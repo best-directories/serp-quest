@@ -1,0 +1,12 @@
+{
+  "name": "serp-quest",
+  "version": "1.0.0",
+  "description": "SERP QUEST — A 16-bit pixel-art RPG quiz game that teaches practical Technical SEO, On-Page, Backlinks, GEO/Schema, and Core Web Vitals. Built by SaaSCity.io.",
+  "private": false,
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify-and-capture.mjs",
+    "presskit": "node scripts/generate-press-art.mjs"
+  }
+}
